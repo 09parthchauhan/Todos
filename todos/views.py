@@ -33,3 +33,4 @@ def delete_todo(request, pk):
         todo.delete()
         return redirect('todo_list')
     return render(request, 'todos/todo_confirm_delete.html', {'todo': todo})
+
